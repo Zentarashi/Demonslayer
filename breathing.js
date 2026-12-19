@@ -11,17 +11,18 @@ document.addEventListener("DOMContentLoaded", function() {
                     td.style.textShadow = '1px 1px 2px #000, 0 0 6px #AFEEEE';
                 });
                 break;
-                case 'Schwarzfunkensäule':
-            tr.querySelectorAll('td').forEach(td => {
-                td.style.background = 'linear-gradient(to top, #111111 20%, #ff4500 75%, #ff8c00 100%)';
-                td.style.webkitBackgroundClip = 'text';
-                td.style.backgroundClip = 'text';
-                td.style.color = 'transparent';
-                td.style.fontWeight = 'bold';
-                // drop-shadow statt textShadow, da textShadow bei transparentem Text nicht sauber aussieht
-                td.style.filter = 'drop-shadow(0 0 4px rgba(255, 69, 0, 0.7))';
-            });
-            break;
+case 'Schwarzfunkensäule':
+    tr.querySelectorAll('td').forEach(td => {
+        td.style.background = 'linear-gradient(to top, #080808 10%, #1a0000 30%, #5c0000 55%, #b30000 75%, #ff2020 100%)';
+        td.style.webkitBackgroundClip = 'text';
+        td.style.backgroundClip = 'text';
+        td.style.color = 'transparent';
+        td.style.fontWeight = 'bold';
+
+        // Dunkelrote Glut mit leichtem Funken-Leuchten
+        td.style.filter = 'drop-shadow(0 0 3px rgba(180, 0, 0, 0.8)) drop-shadow(0 0 6px rgba(255, 20, 20, 0.4))';
+    });
+    break;
 
             case 'Wassersäule':
                 tr.querySelectorAll('td').forEach(td => {
