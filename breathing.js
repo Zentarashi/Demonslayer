@@ -11,6 +11,17 @@ document.addEventListener("DOMContentLoaded", function() {
                     td.style.textShadow = '1px 1px 2px #000, 0 0 6px #AFEEEE';
                 });
                 break;
+                case 'Schwarzfunkensäule':
+            tr.querySelectorAll('td').forEach(td => {
+                td.style.background = 'linear-gradient(to top, #111111 20%, #ff4500 75%, #ff8c00 100%)';
+                td.style.webkitBackgroundClip = 'text';
+                td.style.backgroundClip = 'text';
+                td.style.color = 'transparent';
+                td.style.fontWeight = 'bold';
+                // drop-shadow statt textShadow, da textShadow bei transparentem Text nicht sauber aussieht
+                td.style.filter = 'drop-shadow(0 0 4px rgba(255, 69, 0, 0.7))';
+            });
+            break;
 
             case 'Wassersäule':
                 tr.querySelectorAll('td').forEach(td => {
